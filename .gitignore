@@ -11,3 +11,5 @@ Gemfile.lock
 
 # Swiftgen
 Dozer/Other/Generated/
+config.bat
+node_modules
